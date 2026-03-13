@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# Build directories
+x64/
+Debug/
+Release/
+build/
+
+# Compiled files
+*.obj
+*.exe
+*.log
+*.pdb
+*.ipdb
+*.iobj
+*.tlog
+*.recipe
+
+# OS files
+.DS_Store
+Thumbs.db
